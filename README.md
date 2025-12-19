@@ -1,6 +1,6 @@
-# 📌 Image-to-Image Translation using pix2pix (CGAN)
+#  Image-to-Image Translation using pix2pix (CGAN)
 
-## 📌 Prodigy InfoTech – Generative AI Internship (Task-04)
+##  Prodigy InfoTech – Generative AI Internship (Task-04)
 
 ---
 
