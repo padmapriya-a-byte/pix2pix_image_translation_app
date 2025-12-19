@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>pix2pix Image-to-Image Translation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+    <h1>🖼️ Image-to-Image Translation</h1>
+    <p class="subtitle">pix2pix – Conditional GAN (Task 04)</p>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" accept="image/*" required>
+        <button type="submit">Generate Output</button>
+    </form>
+
+    {% if message %}
+        <p class="error">{{ message }}</p>
+    {% endif %}
+
+    {% if input_image %}
+    <div class="image-section">
+        <div class="card">
+            <h3>Input Image</h3>
+            <img src="{{ url_for('static', filename=input_image) }}">
+        </div>
+
+        <div class="card">
+            <h3>Generated Output</h3>
+            <img src="{{ url_for('static', filename=output_image) }}">
+        </div>
+    </div>
+    {% endif %}
+
+    <p class="note">
+        pix2pix inference was performed in a GPU environment (Google Colab).
+        This web app demonstrates domain-specific image-to-image translation.
+    </p>
+</div>
+
+</body>
+</html>
